@@ -1,0 +1,44 @@
+# Strict allowlist-style .gitignore: keep local workspace untouched while pushing only clean portfolio assets
+
+# Ignore OS, IDE, Python, and build artifacts
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+~$*
+.gemini/
+.system_generated/
+
+# Ignore local academic deliverables, raw simulation dumps, and generator scripts
+*.pdf
+*.docx
+*.pptx
+*.zip
+*.py
+*.mlx
+*.txt
+
+# Ignore raw unorganized local folders (kept intact on local PC)
+VLSI_Project_Master/
+GRAPH/
+IDEAL STAGE 1/
+IDEAL STAGE 2/
+RWL PRE CHARGED/
+VLSI PROJECT/
+WRITEMARGINABLITY/
+poweranalysis/
+transientanalysis/
+vlsiproject/
+temp_extracted_imgs/
+scratch/
+
+# Ignore stray root-level media/data files
+/*.png
+/*.csv
+/*.vcsv
+/*.xlsx
+/*.m

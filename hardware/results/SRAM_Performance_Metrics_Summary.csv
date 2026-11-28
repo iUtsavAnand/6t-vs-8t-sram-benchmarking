@@ -1,0 +1,18 @@
+Parameter,SRAM_6T_Nominal,SRAM_8T_Nominal,Advantage_Notes
+Technology Node,GPDK 90nm (1.2V),GPDK 90nm (1.2V),Identical PDK Process
+Transistor Count,6 Transistors,8 Transistors,8T adds 2T isolated read stack
+Driver NMOS (W/L),400nm / 100nm,400nm / 100nm,Matched for fair baseline
+Load PMOS (W/L),200nm / 100nm,200nm / 100nm,Matched pull-up load
+Access NMOS (W/L),200nm / 100nm,200nm / 100nm,Matched transfer pass gates
+Cell Ratio (Beta),2.0,2.0,Driver to access width ratio
+Pull-Up Ratio (Gamma),1.0,1.0,Load to access width ratio
+Hold SNM,310.27 mV,310.24 mV,Identical bistable core stability
+Read SNM,102.29 mV,310.24 mV,8T achieves 3.03x higher Read SNM
+Read SNM Degradation,67.03 %,0.00 %,8T eliminates read disturb (0.0% loss)
+Write Margin,N/A (Symmetrical),60.00 mV,Vflip = 1.14V; VDD - Vflip = 60 mV
+Write Access Time (TWA),110.0 ps (Est),101.53 ps,Ultra-fast cell internal transition
+Read Access Time (TRA),28.5 ps (Coupled BL),1.76 ps,Decoupled buffer provides 16x faster read
+Leakage Power (27C),0.340 uW,0.397 uW,8T leakage slightly higher due to 2 extra NMOS
+Average Power (27C),2.150 uW,1.997 uW,Active read/write power consumption
+Write PDP (27C),0.236 fJ,0.203 fJ,Energy-delay efficiency product
+Read PDP (27C),0.061 fJ,0.0080 fJ,8T decoupled read yields superior read PDP

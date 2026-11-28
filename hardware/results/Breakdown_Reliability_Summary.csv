@@ -1,0 +1,5 @@
+Regime,Bridging_Resistor_RGD,Hold_SNM_mV,Degradation_Percent,Stability_Tier,Functional_Status
+Nominal Baseline,Open (Inf),310.27,0.00 %,Tier 0: Healthy,Full rail-to-rail stability
+Soft Breakdown,1 M Ohm,308.70,0.80 %,Tier 0: Healthy,Negligible degradation (<1%)
+Hard Breakdown,100 k Ohm,293.90,8.03 %,Tier 1: Degraded,Bistable with 8% margin loss
+Catastrophic Rupture,10 k Ohm,58.54,81.13 %,Tier 1: Critically Degraded,Output collapsed to 0.68V

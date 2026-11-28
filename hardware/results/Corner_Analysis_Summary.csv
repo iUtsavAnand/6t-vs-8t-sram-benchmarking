@@ -1,0 +1,4 @@
+Corner,Temperature_C,Leakage_Power_uW,Average_Power_uW,Write_Delay_ps,Read_Delay_ps,Write_PDP_fJ,Read_PDP_fJ
+27 ^\circC (Nominal),27,0.397,1.997,101.53,4.00,0.203,0.0080
+-40 ^\circC (Cold),-40,0.654,1.940,94.20,4.00,0.183,0.0078
+125 ^\circC (Hot),125,0.367,5.301,181.00,3.00,0.959,0.0159
